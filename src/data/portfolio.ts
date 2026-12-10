@@ -8,9 +8,9 @@ type Project = {
 // Portfolio content adapted from the resume.
 export const portfolio = {
   name: 'Tee Wen Rui',
-  headline: 'Building backend systems and cloud infrastructure.',
+  headline: 'Building software and cloud infrastructure.',
   introduction:
-    'I’m Wen Rui, a Computer Science undergraduate at the National University of Singapore. I work with Java, Spring Boot, AWS, and Kubernetes, and I’m seeking full-stack or cloud engineering roles.',
+    'I’m Wen Rui, a Computer Science undergraduate at the National University of Singapore. I work with React, TypeScript, Java, Spring Boot, AWS, and Kubernetes. I’m open to frontend, backend, full-stack, and cloud engineering roles.',
   education: {
     school: 'National University of Singapore',
     degree: 'Bachelor of Computing in Computer Science',

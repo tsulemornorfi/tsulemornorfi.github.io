@@ -9,6 +9,7 @@ Run `npm install` and `npm run dev` to start locally.
 - Edit `src/data/portfolio.ts` to update the introduction, projects, experience,
   education, skills, and contact details adapted from the resume.
 - Set `email` to display a working contact link.
+- Replace `public/resume.pdf` to update the resume downloaded from the introduction.
 - Add an optional `url` to each project to display its “View project” link.
 - Update each project's `technologies` list to change its technology tags.
 - Add `src/assets/profile.jpg` for the introduction photo. The page automatically

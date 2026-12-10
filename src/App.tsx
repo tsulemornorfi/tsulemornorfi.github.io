@@ -55,9 +55,19 @@ function App() {
             <p className="eyebrow">{portfolio.name} · Software engineering</p>
             <h1 id="intro-title">{portfolio.headline}</h1>
             <p className="introduction">{portfolio.introduction}</p>
-            <a className="button" href="#projects">
-              Explore my work <span aria-hidden="true">↓</span>
-            </a>
+            <div className="hero-actions">
+              <a className="button" href="#projects">
+                Explore my work <span aria-hidden="true">↓</span>
+              </a>
+              <a
+                className="button button-secondary"
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
+                download="Tee-Wen-Rui-Resume.pdf"
+                type="application/pdf"
+              >
+                Download resume (PDF) <span aria-hidden="true">↓</span>
+              </a>
+            </div>
           </div>
           {profilePhoto ? (
             <img
