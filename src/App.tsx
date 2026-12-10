@@ -44,7 +44,7 @@ function App() {
         <nav aria-label="Main navigation">
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
-          <a href="#about">About</a>
+          <a href="#education">Education</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
@@ -127,7 +127,7 @@ function App() {
         <section
           id="education"
           className="section"
-          aria-labelledby="about-title"
+          aria-labelledby="education-title"
         >
           <h2 id="education-title">Education</h2>
           <p className="education-school">{portfolio.education.school}</p>
